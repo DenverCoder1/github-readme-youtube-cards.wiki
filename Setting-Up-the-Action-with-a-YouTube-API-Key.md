@@ -21,7 +21,7 @@
 
 ![image](https://user-images.githubusercontent.com/20955511/189414736-d1e71538-2128-4d68-b198-858fb356ea17.png)
 
-3. Click the button to create a new repository secret
+3. Click the `New repository secret` button to create a new repository secret
 
 ![image](https://user-images.githubusercontent.com/20955511/189414654-fc4f65e7-8c64-40a1-97ca-2e2e92ed582a.png)
 
