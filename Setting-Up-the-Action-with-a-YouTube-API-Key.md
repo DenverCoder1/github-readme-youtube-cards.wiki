@@ -1,3 +1,7 @@
+Some features of YouTube Cards require an API key.
+
+Below you will find the steps to obtain an API key, add it as a repository secret, and use it in a GitHub action.
+
 ## Obtaining a YouTube API Key
 
 1. Go to https://console.developers.google.com/project and sign in
