@@ -1,1 +1,5 @@
 Welcome to the github-readme-youtube-cards wiki!
+
+##### Contents  
+
+* [Setting Up the Action with a YouTube API Key](https://github.com/DenverCoder1/github-readme-youtube-cards/wiki/Setting-Up-the-Action-with-a-YouTube-API-Key)
