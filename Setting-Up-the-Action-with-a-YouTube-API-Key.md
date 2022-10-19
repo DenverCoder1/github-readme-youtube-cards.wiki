@@ -7,7 +7,7 @@ Below you will find the steps to obtain an API key, add it as a repository secre
 1. Go to https://console.developers.google.com/project and sign in
 2. Click "Create Project"
 3. Name your project and click "Create"
-4. Click the "Google APIs" link in the top left corner and select your project
+4. Click the "APIs & Services" link from the top-left navigation menu and select your project
 5. Click "Enable APIs and Services"
 6. Search for "YouTube Data API"
 7. Enable "YouTube Data API v3"
