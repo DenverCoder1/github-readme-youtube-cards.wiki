@@ -1,4 +1,4 @@
-GitHub allows [theme context for images in markdown](https://github.blog/changelog/2021-11-24-specify-theme-context-for-images-in-markdown/) by specifying `#gh-light-mode-only` and `#gh-dark-mode-only` in the linked URL. To take advantage of this feature in YouTube Cards, you can specify JSON objects for `theme_context_light` and `theme_context_dark`.
+GitHub allows theme context for images in markdown by [specifying a hash in the linked URL](https://github.blog/changelog/2021-11-24-specify-theme-context-for-images-in-markdown/) or [with an HTML `<picture>` element](https://github.blog/changelog/2022-05-19-specify-theme-context-for-images-in-markdown-beta/). To take advantage of this feature in YouTube Cards, you can specify JSON objects for `theme_context_light` and `theme_context_dark`.
 
 You can specify any or all colors to be overridden for each theme context as shown below.
 
